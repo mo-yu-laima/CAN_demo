@@ -1,0 +1,31 @@
+# 编译输出文件
+*.o
+*.elf
+*.hex
+*.bin
+*.map
+*.d
+*.su
+
+# STM32CubeIDE 和 Eclipse
+.settings/
+.metadata/
+.recommenders/
+*.launch
+.cproject
+.project
+
+# STM32CubeMX
+*.ioc.bak
+
+# Python 辅助脚本
+_wr.py
+_write.py
+_write_readme.py
+
+# 其他临时文件
+*.log
+*.tmp
+*~
+.DS_Store
+Thumbs.db
