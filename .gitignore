@@ -29,3 +29,7 @@ _write_readme.py
 *~
 .DS_Store
 Thumbs.db
+.mxproject
+
+# Build output directory
+Build/
